@@ -1,4 +1,12 @@
-# Project Nereus: Forensic AI for IUU Fishing Detection 🌊🚤
+# 📅 Project Information
+
+- **Project Name:** Project Nereus – Forensic AI for IUU Fishing Detection
+- **Development Period:** January 2026 – May 2026 (Fourth Semester)
+- **Repository Upload:** Uploaded to GitHub after project completion for portfolio and documentation purposes.
+
+This project was developed as part of my **4th Semester (January–May 2026)** academic work. The repository was uploaded to GitHub after the project's completion to maintain a well-documented portfolio and preserve the project for future reference.
+
+---
 
 ## Overview
 
